@@ -3,9 +3,6 @@ name = "advent-of-code"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "Marco Modenini", email = "modenini.m@mmfg.it" }
-]
 requires-python = ">=3.13"
 dependencies = [
     "requests>=2.34.2",
